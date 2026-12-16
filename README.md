@@ -39,7 +39,7 @@
 <details>
 <summary><b>Нажми, чтобы открыть инструкцию по установке</b></summary>
 
-1. Скачай последний релиз во вкладке [Releases](https://github.com/USERNAME/dot-freestyle/releases).
+1. Скачай последний релиз во вкладке [Releases](https://github.com/InstaDevTech/dot-freestyle/releases).
 2. Распакуй архив в удобную папку.
 3. Открой страницу расширений в браузере (`chrome://extensions/`).
 4. Включи **Режим разработчика** (Developer mode) и нажми **Загрузить распакованное расширение**.
