@@ -1,0 +1,108 @@
+:root {
+  --bg-top: #161b22;
+  --bg-bottom: #090c10;
+  --cell-bg: #0d1117;
+  --cell-border: #30363d;
+  --link-color: #58a6ff;
+  --text-main: #ffffff;
+  --status-green: #3fb950;
+  --status-red: #ff6b6b;
+}
+
+html.ext-themed {
+  isolation: isolate !important;
+  background: transparent !important;
+  min-height: 100%;
+}
+
+html.ext-themed body,
+html.ext-themed .BodyDocument {
+  background: transparent !important;
+  background-image: none !important;
+  min-height: 100vh !important;
+}
+
+html.ext-themed .Menu {
+  background-color: color-mix(in srgb, var(--bg-top) 75%, var(--cell-border)) !important;
+  color: var(--link-color) !important;
+}
+
+html.ext-themed .Name {
+  background-color: var(--status-green) !important;
+  color: #ffffff !important;
+}
+
+html.ext-themed .bold,
+html.ext-themed .italic,
+html.ext-themed .text,
+html.ext-themed .date,
+html.ext-themed .datenoborder,
+html.ext-themed .PageTitle {
+  color: var(--text-main) !important;
+}
+
+/* Standard & Alternating Cells */
+html.ext-themed .td1,
+html.ext-themed .td3 {
+  border-bottom: 1px solid var(--cell-border) !important;
+  border-right: 1px solid var(--cell-border) !important;
+  background-color: var(--cell-bg) !important;
+  color: var(--text-main) !important;
+}
+
+html.ext-themed .td2 {
+  border-bottom: 1px solid var(--cell-border) !important;
+  border-right: 1px solid var(--cell-border) !important;
+  background-image: linear-gradient(
+    to left,
+    color-mix(in srgb, var(--cell-border) 60%, var(--cell-bg)),
+    color-mix(in srgb, var(--bg-top) 80%, var(--cell-bg))
+  ) !important;
+  color: var(--text-main) !important;
+}
+
+html.ext-themed .td4 {
+  border-bottom: 1px solid var(--cell-border) !important;
+  border-right: 1px solid var(--cell-border) !important;
+  background-color: color-mix(in srgb, var(--cell-bg) 70%, #ffffff 15%) !important;
+  color: var(--text-main) !important;
+}
+
+/* Borderless Cells */
+html.ext-themed .td1noborder,
+html.ext-themed .td3noborder {
+  background-color: var(--cell-bg) !important;
+  color: var(--text-main) !important;
+}
+
+html.ext-themed .td2noborder {
+  background-color: color-mix(in srgb, var(--cell-bg) 80%, var(--cell-border)) !important;
+  color: var(--text-main) !important;
+}
+
+/* Table Headers */
+html.ext-themed th {
+  border-bottom: 1px solid var(--cell-border) !important;
+  border-right: 1px solid var(--cell-border) !important;
+  background-color: color-mix(in srgb, var(--bg-bottom) 70%, var(--cell-bg)) !important;
+  color: var(--text-main) !important;
+}
+
+html.ext-themed .bgOrange {
+  background-color: color-mix(in srgb, var(--cell-bg) 75%, #ffffff 10%) !important;
+}
+
+html.ext-themed a.main {
+  color: var(--link-color) !important;
+}
+
+/* Intercept hardcoded inline HTML colors */
+html.ext-themed [style*="color:green" i],
+html.ext-themed [style*="color: green" i] {
+  color: var(--status-green) !important;
+}
+
+html.ext-themed [style*="color:red" i],
+html.ext-themed [style*="color: red" i] {
+  color: var(--status-red) !important;
+}

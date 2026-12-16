@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 340px; font-family: sans-serif; padding: 8px 10px; background: #111; color: #eee; font-size: 12px; margin: 0; }
+    .row { display: flex; gap: 4px; margin-top: 4px; align-items: center; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+    label { display: flex; justify-content: space-between; align-items: center; margin: 2px 0; white-space: nowrap; }
+    .chk { justify-content: flex-start; gap: 4px; cursor: pointer; }
+    input[type="color"] { width: 34px; height: 20px; padding: 0; border: 1px solid #444; background: none; cursor: pointer; }
+    input[type="text"], select { width: 100%; box-sizing: border-box; padding: 3px 5px; background: #222; color: #fff; border: 1px solid #444; font-size: 12px; }
+    input[type="range"] { width: 120px; margin: 0; }
+    hr { border: 0; border-top: 1px solid #333; margin: 6px 0; }
+    button, .file-btn { padding: 3px 7px; cursor: pointer; background: #2a2a2a; color: #fff; border: 1px solid #444; font-size: 11px; white-space: nowrap; text-align: center; }
+    button:hover, .file-btn:hover { background: #383838; }
+    .primary { background: #1d6b34; border-color: #2c8f49; flex: 1; font-weight: bold; padding: 5px; font-size: 12px; }
+    .primary:hover { background: #248240; }
+  </style>
+</head>
+<body>
+  <!-- Themes -->
+  <div class="row" style="margin-top: 0;">
+    <select id="themeList"></select>
+    <button id="loadTheme">Load</button>
+    <button id="deleteTheme" title="Delete theme">X</button>
+  </div>
+  <div class="row">
+    <input type="text" id="newThemeName" placeholder="New theme name...">
+    <button id="saveTheme">Save</button>
+    <button id="exportTheme" title="Copy JSON to clipboard">Copy</button>
+    <button id="importTheme" title="Paste JSON from clipboard">Paste</button>
+  </div>
+
+  <hr>
+
+  <!-- 2-Column Color Grid -->
+  <div class="grid-2">
+    <label>BG Top <input type="color" id="bgTop" value="#0c2f1d"></label>
+    <label>BG Bottom <input type="color" id="bgBottom" value="#050b08"></label>
+    <label>Table Cell <input type="color" id="cellBg" value="#0e1811"></label>
+    <label>Borders <input type="color" id="cellBorder" value="#146124"></label>
+    <label>Links <input type="color" id="linkColor" value="#47d75d"></label>
+    <label>Passed <input type="color" id="statusGreen" value="#67d874"></label>
+  </div>
+
+  <hr>
+
+  <!-- Compact Checkboxes -->
+  <div class="grid-3">
+    <label class="chk"><input type="checkbox" id="hideTitleGif" checked> No title.gif</label>
+    <label class="chk"><input type="checkbox" id="hideClockGif" checked> No clock.gif</label>
+    <label class="chk"><input type="checkbox" id="hidePersonalInfo" checked> Hide Info</label>
+  </div>
+
+  <hr>
+
+  <!-- Compact Background Image Controls -->
+  <div class="row">
+    <input type="text" id="bgImage" placeholder="BG Image URL or builtin">
+    <button id="useBuiltin">Built-in</button>
+    <label class="file-btn">File<input type="file" id="bgFile" accept="image/*" hidden></label>
+    <button id="clearImg">None</button>
+  </div>
+
+  <div class="grid-2" style="margin-top: 5px;">
+    <label>Blur (<span id="blurVal">8</span>px) <input type="range" id="bgBlur" min="0" max="25" value="8" style="width: 75px;"></label>
+    <label>Tint (<span id="tintVal">75</span>%) <input type="range" id="tintOpacity" min="0" max="100" value="75" style="width: 75px;"></label>
+  </div>
+
+  <div class="row" style="margin-top: 7px;">
+    <button id="apply" class="primary">Apply</button>
+    <button id="reset" style="padding: 5px 10px;">Reset</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

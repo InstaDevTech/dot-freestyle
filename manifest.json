@@ -1,0 +1,25 @@
+{
+"manifest_version": 3,
+  "name": "DOT FreeStyle",
+  "version": "1.3",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["bg.jpg", "bg.png", "bg.webp", "bg.gif"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.do.ektu.kz/protected/spa/*"],
+      "exclude_matches": ["*://*/protected/spa/DScheduleSemestr.asp*", "*://*/*dschedulesemestr.asp*"],
+      "css": ["theme.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
