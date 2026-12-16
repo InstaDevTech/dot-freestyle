@@ -5,8 +5,8 @@
 **Твой портал ВКТУ — по твоим правилам.**  
 Расширение для браузера, которое добавляет тёмную тему, кастомный дизайн и полезные QoL-фичи.
 
-[![GitHub stars](https://img.shields.io/github/stars/InstaDevTech/dot-freestyle?style=for-the-badge&color=gold)](https://github.com/USERNAME/dot-freestyle/stargazers)
-[![GitHub release](https://img.shields.io/github/v/release/InstaDevTech/dot-freestyle?style=for-the-badge&color=blue)](https://github.com/USERNAME/dot-freestyle/releases)
+[![GitHub stars](https://img.shields.io/github/stars/InstaDevTech/dot-freestyle?style=for-the-badge&color=gold)](https://github.com/InstaDevTech/dot-freestyle/stargazers)
+[![GitHub release](https://img.shields.io/github/v/release/InstaDevTech/dot-freestyle?style=for-the-badge&color=blue)](https://github.com/InstaDevTech/dot-freestyle/releases)
 [![License](https://img.shields.io/github/license/InstaDevTech/dot-freestyle?style=for-the-badge&color=green)](LICENSE)
 
 ![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
